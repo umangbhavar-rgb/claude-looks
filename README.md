@@ -4,12 +4,6 @@ Umang's mods for the Claude Code desktop app. One for now: [looks](looks/README.
 
 ## Install on a device
 
-The repo is private, so sign in to GitHub first:
-
-```bash
-gh auth login
-```
-
 ```bash
 claude plugin marketplace add umangbhavar-rgb/claude-looks
 ```
